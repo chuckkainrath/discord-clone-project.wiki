@@ -16,7 +16,7 @@
 # Live Chat
     * When viewing a text channel, users will see other users' responses upon submission.
 
-# Direct Messaging
+# Bonus - Direct Messaging
     * Users can privately message other users.
 
 # Bonus - Admin
