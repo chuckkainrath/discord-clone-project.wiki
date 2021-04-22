@@ -10,4 +10,4 @@ Minimum Features required for a minimum viable product, MVP.
 # **[User Stories](https://github.com/chuckkainrath/discord-clone-project/wiki/User-Stories)**
 
 
-# **[Datatbase Schema](input link here)**
+# **[Datatbase Schema](https://github.com/chuckkainrath/discord-clone-project/wiki/Database-Schema)**
