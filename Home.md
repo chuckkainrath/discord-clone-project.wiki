@@ -1,1 +1,10 @@
-Welcome to the discord-clone-project wiki!
+Welcome to our Python Group Project wiki!
+
+Our project is based on a clone of the social interaction app, Discord!
+
+
+# **[Feature List](https://github.com/chuckkainrath/discord-clone-project/wiki/Feature-List)**
+
+Minimum Features required for a minimum viable product, MVP.
+
+# **[Datatbase Schema](input link here)**
