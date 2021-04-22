@@ -1,3 +1,5 @@
+Minimum Features required for a minimum viable product, MVP.
+
 # Users
     * Users can sign up, login, or logout.
     * Users can use a demo login to try out the site.
