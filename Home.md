@@ -7,4 +7,7 @@ Our project is based on a clone of the social interaction app, Discord!
 
 Minimum Features required for a minimum viable product, MVP.
 
+# **[User Stories](https://github.com/chuckkainrath/discord-clone-project/wiki/User-Stories)**
+
+
 # **[Datatbase Schema](input link here)**
