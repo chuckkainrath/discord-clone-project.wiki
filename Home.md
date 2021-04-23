@@ -11,4 +11,4 @@ Our project is based on a clone of the social interaction app, Discord!
 
 # **[Datatbase Schema](https://github.com/chuckkainrath/discord-clone-project/wiki/Database-Schema)**
 
-# **[Api Routes](https://github.com/chuckkainrath/discord-clone-project/wiki/Database-Schema)**
+# **[Api Routes](https://github.com/chuckkainrath/discord-clone-project/wiki/API-Routes)**
