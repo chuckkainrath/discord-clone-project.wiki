@@ -33,7 +33,8 @@
 ## Creating servers
 * As a logged in user:
   * I can create servers
-    * So that others can chat in them.
+    * So that I can create channels for others to talk in.
+    * So that I can invite others to join them.
   * I can delete servers that I create.
 
 ## Inviting others
@@ -56,7 +57,7 @@
 ## Chatting
 * As a logged in user who is a part of the server:
   * I can send and receive messages to and from users
-    * So that I can fulfill my social needs
+    * So users can get new messages loaded to the page in real time without having to refresh
 
 # Direct messaging
 ## Messages
