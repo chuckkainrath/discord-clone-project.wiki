@@ -1,13 +1,5 @@
 # API-Route
 
-## MessageBoard
-An authorized user can access and create messages as well as replies.
-
-    * GET    /api/groups/:groupId/message-board
-    * POST   /api/groups/:groupId/message-board
-    * GET    /api/groups/:groupId/message-board/:messageId
-    * POST   /api/groups/:groupId/message-board/:messageId
-
 ## Server Routes
 | Method   | Route   | Purpose               |
 | -------------- | ----------- | --------------------- |
