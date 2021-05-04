@@ -1,5 +1,3 @@
-# API-Route
-
 ## Server Routes
 | Method   | Route   | Purpose               |
 | -------------- | ----------- | --------------------- |
